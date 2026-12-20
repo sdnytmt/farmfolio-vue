@@ -183,14 +183,9 @@ fieldset label {
 }
 
 .form-metrics {
-    display: flex;
-    align-items: flex-end;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 7px;
-}
-
-.form-metrics .field {
-    flex: 1;
-    min-width: 0;
 }
 
 #notes-container {
@@ -204,16 +199,12 @@ fieldset label {
     margin: 0;
 }
 
-.note-item,
-.note-edit-form {
-    min-width: 0;
-    border: 2px solid #8a6544;
-    background-color: #fff6dd;
-}
-
 .note-item {
+    min-width: 0;
     padding: 12px 14px;
+    border: 2px solid #8a6544;
     border-left-width: 6px;
+    background-color: #fff6dd;
     overflow-wrap: anywhere;
 }
 
@@ -226,6 +217,7 @@ fieldset label {
 .note-item[data-season="spring"] {
     border-left-color: #60834c;
 }
+
 .note-season[data-season="spring"] {
     border-color: #60834c;
     background-color: #cfdfb3;
@@ -234,6 +226,7 @@ fieldset label {
 .note-item[data-season="summer"] {
     border-left-color: #b57d2e;
 }
+
 .note-season[data-season="summer"] {
     border-color: #b57d2e;
     background-color: #f0d894;
@@ -242,6 +235,7 @@ fieldset label {
 .note-item[data-season="fall"] {
     border-left-color: #aa6046;
 }
+
 .note-season[data-season="fall"] {
     border-color: #aa6046;
     background-color: #f0c2a8;
@@ -250,6 +244,7 @@ fieldset label {
 .note-item[data-season="winter"] {
     border-left-color: #607e94;
 }
+
 .note-season[data-season="winter"] {
     border-color: #607e94;
     background-color: #d7e5ed;
@@ -296,12 +291,6 @@ fieldset label {
     font-size: 13px;
 }
 
-.note-profit {
-    padding: 1px 5px;
-    background-color: #dce6bf;
-    color: #294223;
-}
-
 .note-actions {
     margin-top: 10px;
 }
@@ -324,3 +313,8 @@ button[type="submit"] {
     font-size: 11px;
 }
 
+.field input[type="checkbox"] {
+    display: inline-block;
+    width: auto;
+    margin: 0 4px 0 0;
+}
